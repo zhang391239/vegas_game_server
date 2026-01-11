@@ -1,6 +1,7 @@
 import {NextRequest, NextResponse} from "next/server";
 import {http} from "@/lib/request";
 import {ApiResponse} from "@/lib/apiRes";
+import { API_VENDOR_LIST } from "@/config/APIConfig";
 
 export async function GET(request:NextRequest){
     const res = await http.get<any>(API_VENDOR_LIST);
